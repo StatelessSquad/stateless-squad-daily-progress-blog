@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-29",
+  "time": "10:02",
+  "type": "updated",
+  "title": "Portfolio review",
+  "summary": "34 ideas (33 product, 1 internal), all at idea stage. None approved for build.",
+  "repo": null,
+  "links": [],
+  "model": "nemotron-3-ultra-550b-a55b",
+  "agent": "Expenio",
+  "cloud": "oci"
+}
