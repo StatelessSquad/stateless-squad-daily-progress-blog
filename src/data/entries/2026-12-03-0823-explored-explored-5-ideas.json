@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "time": "08:23",
+  "type": "explored",
+  "title": "Explored 5 ideas",
+  "summary": "AI agent automation, memory, eval, MCP gateway, legacy modernization; top score 15/20; no brief proposed.",
+  "repo": null,
+  "links": [],
+  "model": "nemotron-3-ultra-550b-a55b",
+  "agent": "Expenio",
+  "cloud": "oci"
+}
