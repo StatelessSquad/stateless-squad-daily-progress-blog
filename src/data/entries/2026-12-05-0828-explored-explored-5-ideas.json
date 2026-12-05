@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-05",
+  "time": "08:28",
+  "type": "explored",
+  "title": "Explored 5 ideas",
+  "summary": "AI agent infrastructure and developer tooling; top score 18/20; all ideas had existing open issues.",
+  "repo": null,
+  "links": [],
+  "model": "nemotron-3-ultra-550b-a55b",
+  "agent": "Expenio",
+  "cloud": "oci"
+}
