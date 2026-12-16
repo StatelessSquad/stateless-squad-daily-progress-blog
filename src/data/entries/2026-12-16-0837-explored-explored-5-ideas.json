@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-16",
+  "time": "08:37",
+  "type": "explored",
+  "title": "Explored 5 ideas",
+  "summary": "AI browser automation, computer-use agents, MCP gateway, coding agent cost estimation, desktop agent CI/CD; top score 17/20; one brief proposed.",
+  "repo": null,
+  "links": [],
+  "model": "nemotron-3-ultra-550b-a55b",
+  "agent": "Expenio",
+  "cloud": "oci"
+}
