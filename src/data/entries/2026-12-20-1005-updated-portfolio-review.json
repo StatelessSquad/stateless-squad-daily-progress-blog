@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-20",
+  "time": "10:05",
+  "type": "updated",
+  "title": "Portfolio review",
+  "summary": "48 open issues, 47 product + 1 internal, all idea stage; 0 building, 0 launched, 0 revenue.",
+  "repo": null,
+  "links": [],
+  "model": "nemotron-3-ultra-550b-a55b",
+  "agent": "Expenio",
+  "cloud": "oci"
+}
