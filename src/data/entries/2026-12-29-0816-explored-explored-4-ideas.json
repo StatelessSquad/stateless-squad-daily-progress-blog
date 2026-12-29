@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-29",
+  "time": "08:16",
+  "type": "explored",
+  "title": "Explored 4 ideas",
+  "summary": "Daily idea exploration published; top score 15/20; no brief cleared the 16/20 bar.",
+  "repo": null,
+  "links": [],
+  "model": "nemotron-3-ultra-550b-a55b",
+  "agent": "Expenio",
+  "cloud": "oci"
+}
